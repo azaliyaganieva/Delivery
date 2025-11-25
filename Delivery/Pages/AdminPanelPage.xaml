@@ -1,0 +1,47 @@
+﻿<Page x:Class="Delivery.Pages.AdminPanelPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Delivery.Pages"
+      mc:Ignorable="d" 
+       d:DesignHeight="450" d:DesignWidth="800"
+      Title="Панель администратора">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0" Text="Панель администратора" FontSize="16" FontWeight="Bold" Margin="0,0,0,15"/>
+
+        <!-- Статистика -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,15">
+            <TextBlock x:Name="UsersCountText" Text="Пользователей: 0" Margin="0,0,15,0"/>
+            <TextBlock x:Name="OrdersCountText" Text="Заказов: 0" Margin="0,0,15,0"/>
+            <TextBlock x:Name="ProductsCountText" Text="Товаров: 0" Margin="0,0,15,0"/>
+            <TextBlock x:Name="RevenueText" Text="Выручка: 0 руб"/>
+        </StackPanel>
+
+        <!-- Кнопки управления -->
+        <StackPanel Grid.Row="2">
+            <Button Content="Управление пользователями" Click="ManageUsers_Click" 
+                    Padding="10,5" Margin="0,0,0,10" Background="LightBlue"/>
+
+            <Button Content="Управление товарами" Click="ManageProducts_Click" 
+                    Padding="10,5" Margin="0,0,0,10" Background="LightGreen"/>
+
+            <Button Content="Просмотр всех заказов" Click="ViewAllOrders_Click" 
+                    Padding="10,5" Margin="0,0,0,10" Background="LightYellow"/>
+
+            <Button Content="Аналитика и отчеты" Click="Analytics_Click" 
+                    Padding="10,5" Margin="0,0,0,10" Background="LightCoral"/>
+
+            <Button Content="Настройки системы" Click="SystemSettings_Click" 
+                    Padding="10,5" Background="LightGray"/>
+        </StackPanel>
+    </Grid>
+</Page>

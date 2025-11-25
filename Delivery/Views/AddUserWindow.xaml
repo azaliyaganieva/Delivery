@@ -1,0 +1,79 @@
+﻿<Window x:Class="Delivery.Views.AddUserWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Delivery.Views"
+        mc:Ignorable="d"
+      Title="Добавление пользователя" Height="651" Width="450"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0" Text="Добавление пользователя" 
+                   FontSize="18" FontWeight="Bold" 
+                   HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+        <!-- Имя -->
+        <TextBlock Grid.Row="1" Text="Имя:" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="2" x:Name="FirstNameTextBox" Height="30" Margin="0,0,0,15"/>
+
+        <!-- Фамилия -->
+        <TextBlock Grid.Row="3" Text="Фамилия:" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="4" x:Name="LastNameTextBox" Height="30" Margin="0,0,0,15"/>
+
+        <!-- Email -->
+        <TextBlock Grid.Row="5" Text="Email:" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="6" x:Name="EmailTextBox" Height="30" Margin="0,0,0,15"/>
+
+        <!-- Телефон -->
+        <TextBlock Grid.Row="7" Text="Телефон:" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="8" x:Name="PhoneTextBox" Height="30" Margin="0,0,0,15"/>
+
+        <!-- Роль -->
+        <TextBlock Grid.Row="9" Text="Роль:" FontWeight="Bold" Margin="0,0,0,5"/>
+        <ComboBox Grid.Row="10" x:Name="RoleComboBox" Height="30" 
+                  DisplayMemberPath="RoleName" Margin="0,0,0,15"/>
+
+        <!-- Логин -->
+        <TextBlock Grid.Row="11" Text="Логин:" FontWeight="Bold" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="12" x:Name="UsernameTextBox" Height="30" Margin="0,0,0,15"/>
+
+        <!-- Пароль -->
+        <TextBlock Grid.Row="13" Text="Пароль:" FontWeight="Bold" Margin="0,0,0,53"/>
+        <PasswordBox Grid.Row="13" x:Name="PasswordBox" Height="30" Margin="0,22,0,65"/>
+
+        <!-- Активен -->
+        <CheckBox Grid.Row="13" x:Name="IsActiveCheckBox" Content="Активный пользователь" 
+                  IsChecked="True" Margin="0,66,0,14"/>
+
+        <!-- Кнопки -->
+        <StackPanel Grid.Row="16" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Добавить" Click="AddButton_Click" 
+                    Padding="20,10" Background="Green" Foreground="White" 
+                    Margin="0,0,15,0" FontWeight="Bold" Width="120"/>
+            <Button Content="Отмена" Click="CancelButton_Click" 
+                    Padding="20,10" Background="Gray" Foreground="White" 
+                    FontWeight="Bold" Width="120"/>
+        </StackPanel>
+    </Grid>
+</Window>
